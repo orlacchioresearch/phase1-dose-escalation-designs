@@ -1,0 +1,13 @@
+scenario,design,true_mtd_dose,PCS,prob_no_selection,avg_n,pct_at_or_above_mtd,observed_dlt_rate
+MTD at dose 3,3+3,3,0.407,0.026,13.5,46.7,0.206
+MTD at dose 3,BOIN,3,0.55,0.0,30.0,48.6,0.2
+MTD at dose 3,CRM,3,0.668,0.0,30.0,58.1,0.219
+MTD at dose 2,3+3,2,0.416,0.102,10.4,64.0,0.26
+MTD at dose 2,BOIN,2,0.628,0.004,29.9,63.3,0.234
+MTD at dose 2,CRM,2,0.707,0.0,30.0,71.8,0.251
+MTD at dose 4,3+3,4,0.374,0.006,16.0,35.6,0.159
+MTD at dose 4,BOIN,4,0.513,0.0,30.0,40.3,0.171
+MTD at dose 4,CRM,4,0.636,0.0,30.0,48.3,0.185
+All too toxic,3+3,1,0.356,0.522,6.9,100.0,0.368
+All too toxic,BOIN,1,0.654,0.282,25.3,100.0,0.333
+All too toxic,CRM,1,0.911,0.0,30.0,100.0,0.33
